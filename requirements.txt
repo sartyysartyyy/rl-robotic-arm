@@ -1,0 +1,8 @@
+# ── Core ─────────────────────────────────────────────────────────────────
+pybullet>=3.2.6
+gymnasium>=0.29.0
+stable-baselines3[extra]>=2.3.0
+numpy>=1.26.0
+
+# ── Optional: TensorBoard logging ────────────────────────────────────────
+tensorboard>=2.16.0
